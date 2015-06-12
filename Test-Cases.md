@@ -13,8 +13,6 @@
 * [TC 4305 - Tags](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-400-CONTACTS#tc-4305---tags)
 * [TC 4306 - Kategorien](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-400-CONTACTS#tc-4306---kategorien)
 * TC 4307 - Person löschen
-* TC 4308 - Dokumente verwalten
-* TC 4309 - Interne Informationen editieren
 
 # 500 ASSETS
 
