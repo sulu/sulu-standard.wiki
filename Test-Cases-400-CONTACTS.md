@@ -131,34 +131,13 @@
 
 | # | Aktion | Resultat |
 | ------------- | :------------- | :------------- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-
-## TC 4308 - Aktivitäten verwalten
-
-| # | Aktion | Resultat |
-| ------------- | :------------- | :------------- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-
-## TC 4309 - Dokumente verwalten
-
-| # | Aktion | Resultat |
-| ------------- | :------------- | :------------- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-
-## TC 4310 - Interne Informationen editieren
-
-| # | Aktion | Resultat |
-| ------------- | :------------- | :------------- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| 1 | Wähle im Modul "Kontakte" die Kategorie "Personen" und klicke in der Listenansicht auf das "Bearbeiten" Icon bei einem Kontakt. | Die Detailmaske zur Bearbeitung eines Kontakts wird dargestellt. |
+| 2 | Wähle die Funktion "Löschen" in der Toolbar. | Ein Overlay mit Warnung wird angezeigt. |
+| 3 | Klicke im Overlay den Abbrechen Button. | Das Overlay wird geschlossen. |
+| 4 | Wähle nochmals die Funktion "Löschen" in der Toolbar. | Ein Overlay mit Warnung wird angezeigt. |
+| 5 | Klicke im Overlay den Ok Button. | Der Kontakt wird gelöscht und die Listenansicht der Kontakte angezeigt. |
+| 6 | Benutze die Suche um zu prüfen ob der Kontakt tatsächlich gelöscht wurde. | Die Suche findet den gelöschten Kontakt nicht mehr. |
+| 7 | Erstelle einen neuen Kontakt und kehre danach wieder zur Listenansicht der Kontakte zurück, benutze die Suche um den neuen Kontakt anzeigen zu lassen. | Der neu angelegte Kontakt wird in den Suchergebnissen angezeigt. |
+| 8 | Markiere die Checkbox vor dem gerade neu angelegten Kontakt und wähle das Löschen Symbol aus der Toolbar. | Ein Overlay mit Warnung wird angezeigt. |
+| 9 | Klicke im Overlay den Ok Button. | Der Kontakt wird aus den Suchergebnissen entfernt. |
+| 10 | Benutze die Suche um zu prüfen ob der Kontakt tatsächlich gelöscht wurde. | Die Suche findet den gelöschten Kontakt nicht mehr. |
