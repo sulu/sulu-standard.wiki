@@ -73,6 +73,32 @@
 
 | # | Aktion | Resultat |
 | ------------- | :------------- | :------------- |
+| 1 | Wähle im Modul "Kontakte" die Kategorie "Personen" und klicke in der Listenansicht auf das "Bearbeiten" Icon beim zuvor angelegten Kontakt. | Die Detailmaske zur Bearbeitung des zuvor angelegten Kontakts wird dargestellt. |
+|  |  | Unter "Personendetails" werden die Felder "E-Mail (Arbeit)", "Telefon (Arbeit)", "Fax (Arbeit)" und Notiz angezeigt. |
+| 2 | Bewege den Mauszeiger in den Bereich "Personendetails". | Das Icon "Einstellungen" wird bei den „Personendetails" angezeigt. |
+| 3 | Wähle unter Einstellungen den Eintrag "Felder editieren". | Das Overlay "Felder editieren" wird angezeigt. |
+|  |  | Die Felder "Adresse (Arbeit)", "E-Mail (Arbeit)", "Fax (Arbeit)" und " Telefon (Arbeit)" werden angezeigt. |
+| 4 | Ändere das Feld "E-Mail (Arbeit)" in "E-Mail (Privat)" und bestätige die Eingabe mit Klick auf den Haken. | Das Overlay wird geschlossen und das  Label "E-Mail (Arbeit)" wurde auf "E-Mail (Privat)" geändert. |
+| 5 | Gib eine gültige E-Mail Adresse in das Feld "E-Mail (Privat)" ein und wähle wiederum unter Einstellungen den Eintrag "Felder editieren". Ändere das Feld "E-Mail (Privat)" in "E-Mail (Arbeit)" und bestätige die Eingabe mit Klick auf den Haken. | Das Label "E-Mail (Privat)" wurde auf "E-Mail (Arbeit)" geändert und die eingegebene E-Mail Adresse übernommen. |
+| 6 | Wähle unter Einstellungen den Eintrag "Neue Felder hinzufügen". | Das Overlay "Neue Felder hinzufügen" wird angezeigt. |
+|  |  | Das erste Dropdown enthält die Werte "E-Mail", "Fax", "Telefon" und "Website". |
+| 7 | Wähle im ersten Dropdown den Eintrag "E-Mail". | Das zweite Dropdown enthält die Werte "Arbeit" und "Privat". |
+| 8 | Wähle im ersten Dropdown den Eintrag "Fax". | Das zweite Dropdown enthält die Werte "Arbeit" und "Privat". |
+| 9 | Wähle im ersten Dropdown den Eintrag "Telefon". | Das zweite Dropdown enthält die Werte "Arbeit", „Privat" und „Mobil". |
+| 10 | Wähle im ersten Dropdown den Eintrag "Website". | Das zweite Dropdown enthält die Werte "Arbeit" und "Privat". |
+| 11 | Wähle im ersten Dropdown den Eintrag "Website" und im zweiten Dropdown den Eintrag "Privat", bestätige die Eingabe mit Klick auf den Haken. | Das Feld "Internetseite (Privat)" wurde den Kontaktdetails hinzugefügt. |
+| 12 | Gib eine ungültige URL in das Feld "Internetseite (Privat)" ein (zB. „test") und verlasse das Eingabefeld. | Das Feld "Internetseite (Privat)" wird rot umrandet dargestellt. |
+| 13 | Gib eine gültige URL in das Feld "Internetseite (Privat)" ein und verlasse das Eingabefeld. | Die rote Umrandung wird entfernt. |
+| 14 | Klicke auf die Feld-Typ-Bezeichnung http:// vom Feld "Internetseite (Privat)". | Die hinterlegte URL wird in einem neuen Browser Tab geöffnet. |
+| 15 | Wähle die Funktion "Speichern" in der Toolbar. |  |
+
+## TC 4304 - Berechtigungen editieren
+
+| # | Aktion | Resultat |
+| ------------- | :------------- | :------------- |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
