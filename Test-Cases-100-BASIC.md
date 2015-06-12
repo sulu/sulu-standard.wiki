@@ -39,7 +39,7 @@
 |  |  | Links unten in der Navigationsleiste wird der Vor- und Nachname des registrierten Benutzers angezeigt. |
 | 4 | Klick auf den Namen des registrierten Benutzers. | Im CRM Bereich wird die Detailmaske des registrierten Benutzers geöffnet. |
 
-## TC 1551 - Logout
+## TC 1552 - Logout
 
 | # | Aktion | Resultat |
 | ------------- | :------------- | :------------- |
