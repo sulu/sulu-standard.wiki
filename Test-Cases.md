@@ -12,7 +12,7 @@
 * [TC 4304 - Berechtigungen editieren](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-400-CONTACTS#tc-4304---berechtigungen-editieren)
 * [TC 4305 - Tags](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-400-CONTACTS#tc-4305---tags)
 * [TC 4306 - Kategorien](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-400-CONTACTS#tc-4306---kategorien)
-* TC 4307 - Person löschen
+* [TC 4307 - Person löschen](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-400-CONTACTS#tc-4307---person-löschen)
 
 # 500 ASSETS
 
