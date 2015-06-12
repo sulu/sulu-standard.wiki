@@ -24,7 +24,7 @@
 * TC 5303 – Datei einer Kollektion bearbeiten
 * TC 5304 – Mehrere Dateien einer Kollektion bearbeiten
 * TC 5305 – Bilder einer Kollektion löschen
-* TC 5305 – Kollektion löschen
+* TC 5306 – Kollektion löschen
 
 # 600 GLOBAL
 
