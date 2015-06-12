@@ -7,3 +7,4 @@
 * [TC 4301 - Neue Person anlegen](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-400-CONTACTS#tc-4301---neue-person-anlegen)
 * [TC 4302 - Personendetails bearbeiten](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-400-CONTACTS#tc-4302---personendetails-bearbeiten)
 * [TC 4303 - Felder der Personendetails editieren](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-400-CONTACTS#tc-4303---felder-der-personendetails-editieren)
+* [TC 4304 - Berechtigungen editieren](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-400-CONTACTS#tc-4304---berechtigungen-editieren)
