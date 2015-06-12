@@ -28,3 +28,19 @@
 | 17 | Bewege den Mauszeiger in der Listenansicht über einige Einträge. | Der Listeneintrag wird farblich hervorgehoben. |
 |  |  | Es erscheint ein "Bearbeiten" Icon beim aktuell hervorgehobenen Eintrag. |
 | 18 | Klicke das "Bearbeiten" Icon bei einem hervorgehobenen Eintrag in der Liste. | Die Detailmaske zur Bearbeitung des Eintrags wird geöffnet. |
+
+## TC 1551 - Login
+
+| # | Aktion | Resultat |
+| ------------- | :------------- | :------------- |
+| 1 | URL http://sulu.io/admin/login eingeben. | Das SULU Login Formular wird angezeigt. |
+| 2 | Login mit falscher E-Mail und Passwort Kombination. | Fehlermeldung wird angezeigt. |
+| 3 | Login mit korrekter E-Mail und Passwort Kombination. | Zutritt in die SULU Admin Oberfläche als registrierter Benutzer. |
+|  |  | Links unten in der Navigationsleiste wird der Vor- und Nachname des registrierten Benutzers angezeigt. |
+| 4 | Klick auf den Namen des registrierten Benutzers. | Im CRM Bereich wird die Detailmaske des registrierten Benutzers geöffnet. |
+
+## TC 1551 - Logout
+
+| # | Aktion | Resultat |
+| ------------- | :------------- | :------------- |
+| 1 | Klick auf das Schlosssymbol neben dem Namen des registrierten Benutzers. | Benutzer wird ausgeloggt, die Login Maske wird angezeigt. |
