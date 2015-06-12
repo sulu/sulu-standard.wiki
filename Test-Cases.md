@@ -13,3 +13,6 @@
 * [TC 4305 - Tags](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-400-CONTACTS#tc-4305---tags)
 * [TC 4306 - Kategorien](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-400-CONTACTS#tc-4306---kategorien)
 * [TC 4307 - Person löschen](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-400-CONTACTS#tc-4307---person-löschen)
+* [TC 4308 - Aktivitäten verwalten](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-400-CONTACTS#tc-4308---aktivitäten-verwalten)
+* [TC 4309 - Dokumente verwalten](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-400-CONTACTS#tc-4309---dokumente-verwalten)
+* [TC 4310 - Interne Informationen editieren](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-400-CONTACTS#tc-4310---interne-informationen-editieren)
