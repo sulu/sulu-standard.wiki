@@ -50,10 +50,29 @@
 
 | # | Aktion | Resultat |
 | ------------- | :------------- | :------------- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| 1 | Wähle im Modul "Kontakte" die Kategorie "Personen" und klicke in der Listenansicht auf das "Bearbeiten" Icon beim zuvor angelegten Kontakt. | Die Detailmaske zur Bearbeitung des zuvor angelegten Kontakts wird dargestellt. |
+| 2 | Klicke im Reiter "Details" bei den Personendetails "Adresse hinzufügen" auf das + Symbol. | Das Overlay "Adresse hinzufügen" wird geöffnet. |
+| 3 | Öffne das Dropdown "Arbeit". | Die Werte „Arbeit" und „Privat" werden angezeigt. |
+| 4 | Wähle im Dropdown den Wert "Arbeit". | Das Dropdown wird geschlossen und der Wert "Arbeit" ist selektiert. |
+| 5 | Wähle „Lieferadresse“ mit Klick auf die Checkbox. | Ein grüner Hacken markiert die Checkbox als aktiv. |
+| 6 | Gib nun für alle Adressfelder Werte an und bestätige die Eingaben mit Klick auf den Haken. | Das Overlay "Adresse hinzufügen" wird geschlossen. |
+|  |  | Über dem + Symbol wird die hinzugefügte Adresse angezeigt. |
+|  |  | Als Label ist der hinzugefügten Adresse "Adresse (Arbeit)" vorangestellt. |
+| 7 | Klicke auf die neu hinzugefügte Adresse.  | Das Overlay "Adresse editieren" wird geöffnet. |
+|  |  | Alle Felder sind wie zuvor befüllt dargestellt. |
+| 8 | Ändere den Wert im Dropdown "Arbeit" auf "Privat" und bestätige die Eingabe mit Klick auf den Haken. | Das Overlay wird geschlossen und als Label ist der hinzugefügten Adresse "Adresse (Privat)" vorangestellt. |
+| 9 | Speichere den Kontakt und kehre zurück zur Listenansicht der Personen. | In der Listenansicht wird beim Kontakt die Email, Organisation, Stadt und Telefon angezeigt. |
+| 10 | Klicke auf "Bearbeiten" beim Kontakt. |  |
+| 11 | Bewege den Mauszeiger auf die neu hinzugefügte Adresse. | Hinter der Adresse wird ein x Symbol angezeigt. |
+| 12 | Klicke auf das x Symbol hinter der Adresse. | Die hinzugefügte Adresse wird entfernt. |
+| 13 | Gib unter "Personendetails" bei "Telefon (Arbeit)" einen Text ein (zB. „test") und verlasse das Eingabefeld. | Das Feld "Telefon (Arbeit)" wird nach Verlassen des Feldes rot umrandet. |
+| 14 | Gib beim Feld "Telefon (Arbeit)" einen nummerischen Wert ein und verlasse das Eingabefeld. | Die rote Umrandung wird entfernt. |
+| 15 | Gib eine Notiz ein und wähle die Funktion "Speichern" in der Toolbar, kehre zurück zur Listenansicht und öffne den zuvor angelegten Kontakt. | Alle Daten wurden wie eingegeben gespeichert. |
+
+## TC 4303 - Personendetails bearbeiten
+
+| # | Aktion | Resultat |
+| ------------- | :------------- | :------------- |
 |  |  |  |
 |  |  |  |
 |  |  |  |
