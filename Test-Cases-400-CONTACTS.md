@@ -69,7 +69,7 @@
 | 14 | Gib beim Feld "Telefon (Arbeit)" einen nummerischen Wert ein und verlasse das Eingabefeld. | Die rote Umrandung wird entfernt. |
 | 15 | Gib eine Notiz ein und wähle die Funktion "Speichern" in der Toolbar, kehre zurück zur Listenansicht und öffne den zuvor angelegten Kontakt. | Alle Daten wurden wie eingegeben gespeichert. |
 
-## TC 4303 - Personendetails bearbeiten
+## TC 4303 - Felder der Personendetails editieren
 
 | # | Aktion | Resultat |
 | ------------- | :------------- | :------------- |
