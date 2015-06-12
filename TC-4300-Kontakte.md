@@ -29,11 +29,29 @@
 |  |  | Die Breadcrumb "Kontakte > Personen" wurde um die ID ergänzt. |
 |  |  | Neben dem Reiter "Details" werden die zusätzlichen Reiter "Dokumente" und "Berechtigungen" angezeigt. |
 | 15 | Gib eine formal ungültige E-Mail Adresse (zB. xyz@ab) in das Feld "E-Mail (Arbeit)" ein und wähle die Funktion "Speichern" in der Toolbar. | Das Feld wird als fehlerhaft gekennzeichnet. |
-| 16 |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| 16 | Gib eine gültige E-Mail Adresse in das Feld ein und wähle die Funktion "Speichern" in der Toolbar. | Das Feld ist nicht mehr als fehlerhaft gekennzeichnet. |
+| 17 | Klicke auf das "<" Symbol neben dem Namen im blauen Header. | Die Listenansicht der Personen wird angezeigt. |
+| 18 | Gib im Suchfeld oben rechts den Vornamen und Nachnamen des neu angelegten Kontakts ein und drücke ENTER. | Der Eintrag wird in der Listenansicht mit Werten in den Spalten "Vorname", "Nachname" und "E-Mail" dargestellt. |
+| 19 | Klicke in der Listenansicht auf das "Bearbeiten" Icon beim zuvor neu angelegten Kontakt. | Die Detailmaske zur Bearbeitung des Kontakts wird geöffnet. |
+|  |  | Die Felder "Anrede", "Titel", "Vorname", "Nachname" und "E-Mail (Arbeit)" sind mit den zuvor eingegebenen Werten befüllt. |
+| 20 | Klicke das Feld "Position". | Es kann keine Position hinterlegt werden (es muss zuerst ein Unternehmen zugewiesen werden). |
+| 21 | Gib beim Feld "Organisation" einen Buchstaben ein (zB. "a"). | Es erscheint ein Dropdown mit Organisationen, deren Firmenwortlaut den eingegebenen Buchstaben enthalten. |
+| 22 | Gib beim Feld "Organisation" einen weiteren Buchstaben ein (zB. "b"). | Im Dropdown werden Organisationen dargestellt, deren Firmenwortlaut beide Buchstaben enthalten. |
+| 23 | Wähle eine Organisation aus der Dropdown Liste. | Das Dropdown wird geschlossen und der ausgewählte Wert in das Feld "Organisation" übernommen. |
+| 24 | Wähle einen Wert im Dropdown "Position". | Das Dropdown wird geschlossen und der ausgewählte Wert in das Feld "Position" übernommen. |
+| 25 | Gib eine Grußformel ein. |  |
+| 26 | Klicke in das Feld "Geburtstag". | Der DatePicker wird angezeigt. |
+| 27 | Wähle ein Datum im DatePicker. | Das ausgewählte Datum wird in das Feld "Geburtstag" übernommen. |
+| 28 | Überschreibe das Datum im Feld "Geburtstag" mit einem Text (zB. "test"). | Beim Verlassen des Feldes "Geburtstag" wird der eingegebene Text durch das aktuelle Datum ersetzt. |
+| 29 | Aktiviere die Checkbox "Gesperrt". | Die Checkbox wird als aktiv dargestellt. |
+| 30 | Wähle die Funktion "Speichern" in der Toolbar, kehre zurück zur Listenansicht und öffne den zuvor angelegten Kontakt. | Alle Daten "Anrede", "Titel", "Vorname", "Nachname", "Organisation", "Position", "Grußformel", "Geburtstag" wurden wie eingegeben gespeichert und die Checkbox "Gesperrt" ist aktiviert. |
+| 31 | Deaktiviere die Checkbox "Gesperrt" und wähle die Funktion "Speichern" in der Toolbar. |  |
+
+## TC 4302 - Kontaktdetails bearbeiten
+
+
+| # | Aktion | Resultat |
+| ------------- | :------------- | :------------- |
 |  |  |  |
 |  |  |  |
 |  |  |  |
