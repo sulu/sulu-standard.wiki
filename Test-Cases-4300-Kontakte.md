@@ -1,6 +1,5 @@
 ## TC 4301 - Neuen Kontakt anlegen
 
-
 | # | Aktion | Resultat |
 | ------------- | :------------- | :------------- |
 | 1 | Wähle im Modul "Kontake" die Kategorie "Personen" und klicke in der Toolbar auf "Hinzufügen". | Die leere Detailmaske zur Anlage eines Kontakts wird dargestellt. |
@@ -48,7 +47,6 @@
 | 31 | Deaktiviere die Checkbox "Gesperrt" und wähle die Funktion "Speichern" in der Toolbar. |  |
 
 ## TC 4302 - Kontaktdetails bearbeiten
-
 
 | # | Aktion | Resultat |
 | ------------- | :------------- | :------------- |
