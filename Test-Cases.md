@@ -1,6 +1,8 @@
 # 100 BASIC
 
 * [TC 1101 - List Views](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-100-BASIC#tc-1101---list-views)
+* [TC 1551 - Login](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-100-BASIC#tc-1551---login)
+* [TC 1552 - Logout](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-100-BASIC#tc-1552---logout)
 
 # 400 CONTACTS
 
