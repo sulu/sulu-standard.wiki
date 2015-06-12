@@ -1,0 +1,7 @@
+## TC 4301 - Neuen Kontakt anlegen
+
+
+| # | Aktion | Resultat |
+| ------------- | ------------- | ------------- |
+| 1 | Wähle im Modul "Kontake" die Kategorie "Personen" und klicke in der Toolbar auf "Hinzufügen". | Die leere Detailmaske zur Anlage eines Kontakts wird dargestellt. |
+| 2 | Öffne das Dropdown "Anrede". | Die Werte "Herr" und "Frau" werden dargestellt. |
