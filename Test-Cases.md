@@ -10,3 +10,6 @@
 * [TC 4302 - Personendetails bearbeiten](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-400-CONTACTS#tc-4302---personendetails-bearbeiten)
 * [TC 4303 - Felder der Personendetails editieren](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-400-CONTACTS#tc-4303---felder-der-personendetails-editieren)
 * [TC 4304 - Berechtigungen editieren](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-400-CONTACTS#tc-4304---berechtigungen-editieren)
+* [TC 4305 - Tags](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-400-CONTACTS#tc-4305---tags)
+* [TTC 4306 - Kategorien](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-400-CONTACTS#tc-4306---kategorien)
+* [TTC 4307 - Person löschen](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-400-CONTACTS#tc-4307---person-löschen)
