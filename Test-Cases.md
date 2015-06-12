@@ -16,3 +16,7 @@
 * [TC 4308 - Aktivitäten verwalten](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-400-CONTACTS#tc-4308---aktivitäten-verwalten)
 * [TC 4309 - Dokumente verwalten](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-400-CONTACTS#tc-4309---dokumente-verwalten)
 * [TC 4310 - Interne Informationen editieren](https://github.com/sulu-io/sulu-standard/wiki/Test-Cases-400-CONTACTS#tc-4310---interne-informationen-editieren)
+
+# 500 ASSETS
+
+# 600 GLOBAL
