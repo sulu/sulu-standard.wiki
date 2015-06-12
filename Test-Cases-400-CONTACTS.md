@@ -96,6 +96,23 @@
 
 | # | Aktion | Resultat |
 | ------------- | :------------- | :------------- |
+| 1 | Wähle im Modul "Kontakte" die Kategorie "Personen" und klicke in der Listenansicht auf das "Bearbeiten" Icon beim zuvor angelegten Kontakt. | Die Detailmaske zur Bearbeitung des zuvor angelegten Kontakts wird dargestellt. |
+| 2 | Wechsle auf den Reiter "Berechtigungen" und trage einen Benutzernamen und ein Passwort ein. | Beim Wechsel in das Feld "Passwort wiederholen" werden beide Passwort-Felder rot umrandet. |
+| 3 | Gib im Feld "Passwort wiederholen" das gleiche Passwort ein wie zuvor beim Feld "Passwort". | Beim Verlassen des Feldes "Passwort wiederholen" wird die rote Umrandung entfernt, sofern die Felder "Passwort" und "Passwort wiederholen" die gleichen Daten enthalten. |
+| 4 | Stelle sicher, dass in der Auflistung der Berechtigungen die Checkbox beim Eintrag "User" deaktiviert ist und melde dich mittels Klick auf das Schloßsymbol neben deinem Namen unten links vom Backend ab. | Die Login Maske wird angezeigt. |
+| 5 | Login mit dem zuvor beim neuen Kontakt hinterlegten Usernamen und Passwort. | Der Login schlägt fehl, eine Fehlermeldung wird angezeigt. |
+| 6 | Login mit deinem üblichen User |  |
+| 7 | Wähle im Modul "Kontakt" die Kategorie "Personen" und klicke in der Listenansicht auf das "Bearbeiten" Icon beim zuvor angelegten Kontakt. | Die Detailmaske zur Bearbeitung des zuvor angelegten Kontakts wird dargestellt. |
+| 8 | Wechsle auf den Reiter "Berechtigungen" und aktiviere die Checkbox vor der Berechtigung "User". Speichere die Änderung. | Die Checkbox vor dem Eintrag "User" ist aktiviert. |
+| 9 | Logout | Die Login Maske wird angezeigt. |
+| 10 | Login mit dem zuvor beim neuen Kontakt hinterlegten Usernamen und Passwort. | Der Login funktioniert nun. |
+
+## TC 4305 - Tags
+
+| # | Aktion | Resultat |
+| ------------- | :------------- | :------------- |
+|  |  |  |
+|  |  |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
