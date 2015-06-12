@@ -19,4 +19,14 @@
 
 # 500 ASSETS
 
+* TC 5301 – Kollektion anlegen und bearbeiten
+* TC 5302 – Dateien zu einer Kollektion hinzufügen
+* TC 5303 – Datei einer Kollektion bearbeiten
+* TC 5304 – Mehrere Dateien einer Kollektion bearbeiten
+* TC 5305 – Bilder einer Kollektion löschen
+* TC 5305 – Kollektion löschen
+
 # 600 GLOBAL
+
+* TC 6401 – Kategorien verwalten
+* TC 6402 – Tags verwalten
