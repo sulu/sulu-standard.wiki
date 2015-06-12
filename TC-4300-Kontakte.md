@@ -18,6 +18,22 @@
 |  |  | Im Dropdown "Titel" ist der gelöschte Eintrag nicht mehr vorhanden. |
 | 9 | Wähle nochmals den Eintrag "Bearbeiten" im Dropdown "Titel" und wähle "Neuer Eintrag". | Im Overlay "Einträge editieren" ist der zuvor gelöschte Eintrag nicht mehr vorhanden. |
 |  |  | Am Ende der Liste wird ein leeres Eingabefeld angezeigt. |
+| 10 | Gib die Bezeichnung für den zuvor gelöschten Eintrag in das leere Eingabefeld ein und bestätige die Änderung mit Klick auf den Haken. | Das Overlay "Einträge editieren" wird geschlossen. |
+|  |  | Im Dropdown "Titel" ist der neue Eintrag vorhanden. |
+| 11 | Wähle einen Wert im Dropdown "Titel". | Das Dropdown wird geschlossen und der ausgewählte Wert in das Feld "Titel" übernommen. |
+| 12 | Wähle die Funktion "Speichern" in der Toolbar. | Die Labels "Vorname" und "Nachname" werden rot dargestellt und die Felder rot umrandet. |
+| 13 | Gib einen Vornamen ein und wechsle in das Feld "Nachname". | Das Label "Vorname" wird in grau dargestellt und die rote Umrandung des Feldes wurde entfernt. |
+| 14 | Gib einen Nachnamen ein und wähle die Funktion "Speichern" in der Toolbar. | Der Kontakt ist angelegt und gespeichert. |
+|  |  | Der Speichern Button wechselt von gelb auf weiss. |
+|  |  | Im blauen Header wurde "Personen" durch den eingegebenen Vor- und Nachnamen ersetzt. |
+|  |  | Die Breadcrumb "Kontakte > Personen" wurde um die ID ergänzt. |
+|  |  | Neben dem Reiter "Details" werden die zusätzlichen Reiter "Dokumente" und "Berechtigungen" angezeigt. |
+| 15 | Gib eine formal ungültige E-Mail Adresse (zB. xyz@ab) in das Feld "E-Mail (Arbeit)" ein und wähle die Funktion "Speichern" in der Toolbar. | Das Feld wird als fehlerhaft gekennzeichnet. |
+| 16 |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
