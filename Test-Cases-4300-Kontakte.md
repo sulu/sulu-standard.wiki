@@ -1,4 +1,4 @@
-## TC 4301 - Neuen Kontakt anlegen
+## TC 4301 - Neue Person anlegen
 
 | # | Aktion | Resultat |
 | ------------- | :------------- | :------------- |
@@ -46,7 +46,7 @@
 | 30 | Wähle die Funktion "Speichern" in der Toolbar, kehre zurück zur Listenansicht und öffne den zuvor angelegten Kontakt. | Alle Daten "Anrede", "Titel", "Vorname", "Nachname", "Organisation", "Position", "Grußformel", "Geburtstag" wurden wie eingegeben gespeichert und die Checkbox "Gesperrt" ist aktiviert. |
 | 31 | Deaktiviere die Checkbox "Gesperrt" und wähle die Funktion "Speichern" in der Toolbar. |  |
 
-## TC 4302 - Kontaktdetails bearbeiten
+## TC 4302 - Personendetails bearbeiten
 
 | # | Aktion | Resultat |
 | ------------- | :------------- | :------------- |
