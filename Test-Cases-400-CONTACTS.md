@@ -111,10 +111,26 @@
 
 | # | Aktion | Resultat |
 | ------------- | :------------- | :------------- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| 1 | Wähle im Modul "Kontakte" die Kategorie "Personen" und klicke in der Listenansicht auf das "Bearbeiten" Icon beim zuvor angelegten Kontakt. | Die Detailmaske zur Bearbeitung des zuvor angelegten Kontakts wird dargestellt. |
+| 2 | Gib im Reiter "Details" im Abschnitt "Zuordnungen" bei Tags einen Text ein, zB. "team". | Es werden Tag-Vorschläge mit dem eingegebenen Text angezeigt. |
+| 3 | Wähle einen der Vorschläge aus. | Der Vorschlag wird als Tag wird in das Tag Feld übernommen. |
+| 4 | Gib einen weiteren Text ein, zB. "leiter" und wähle einen der Vorschläge aus. | Auch der zweite Vorschlag wird in das Tag Feld übernommen. |
+| 5 | Klicke beim ersten Tag im Feld auf das x. | Der Tag wird entfernt. |
+| 6 | Speichere den Kontakt und aktualisiere die Seite. | Der Tag wurde gespeichert. |
+
+## TC 4306 - Kategorien
+
+| # | Aktion | Resultat |
+| ------------- | :------------- | :------------- |
+| 1 | Wähle im Modul "Kontakt" die Kategorie "Personen" und klicke in der Listenansicht auf das "Bearbeiten" Icon beim zuvor angelegten Kontakt. | Die Detailmaske zur Bearbeitung des zuvor angelegten Kontakts wird dargestellt. |
+| 2 | Öffne im Reiter "Details" unter "Zuordnungen" eine Kategorie durch Klick auf das vorangestellte Pfeil-Symbol. | Die Kategorie öffnet sich und zeigt die untergeordneten Kategorien. |
+| 3 | Aktiviere einige Kategorien auf unterschiedlichen Ebenen durch aktivieren der vorangestellten Checkboxen. | Die Checkboxen werden aktiviert. |
+| 4 | Speichere die Kategorienzuordnungen und kehre zurück zur Listenansicht der Kontakte. Öffne den zuvor angelegten Kontakt und prüfe die zugeordneten Kategorien. | Die gewählten Kategorien sind aktiviert. |
+
+## TC 4307 - Person löschen
+
+| # | Aktion | Resultat |
+| ------------- | :------------- | :------------- |
 |  |  |  |
 |  |  |  |
 |  |  |  |
